@@ -37,19 +37,84 @@ Registro completo de los pacientes, métricas biométricas, evolución de diagn�
 
 <img width="1498" height="878" alt="image" src="https://github.com/user-attachments/assets/1b0b5031-48a3-47fc-b022-468aa25b4dcd" />
 
-### B. Módulo de Agendamiento y CRM
+### B. Módulo de Clientes
+Esta interfaz permite la consulta exhaustiva del perfil de cada propietario y sus mascotas, facilitando la creación ágil de nuevos registros clínicos desde el mismo panel de gestión. Proporciona una visión 360° al integrar datos personales, historial cronológico de citas y métricas de gasto individual, asegurando una atención personalizada
+
+<img width="949" height="834" alt="image" src="https://github.com/user-attachments/assets/b4ad2a64-9fd3-4669-bbe6-a6cfe8fb4df6" />
+
+
+<img width="1450" height="597" alt="image" src="https://github.com/user-attachments/assets/e8114a30-3508-4645-91cf-c64a3737800c" />
+
+
+<img width="1492" height="859" alt="image" src="https://github.com/user-attachments/assets/53e92a28-47dc-463e-9753-94e39ce9a821" />
+
+
+<img width="1053" height="866" alt="image" src="https://github.com/user-attachments/assets/c7d951e7-30fa-4dea-880f-f2997b673035" />
+
+
+### C. Módulo de Agendamiento y Gestión de Citas
 Gestión integrada de clientes (tutores) y pacientes, junto con un sistema fluido de reserva y planificación de citas médicas para optimizar la agenda del centro.
 
 <img width="936" height="816" alt="image" src="https://github.com/user-attachments/assets/19d0223a-1ccf-451a-8588-885122f63f1b" />
 
 
-<img width="1422" height="868" alt="image" src="https://github.com/user-attachments/assets/4a66f947-cf99-4019-9840-39432d9135fa" />
+Aqui mismo podremos agendar nuevas citas, para esto debemos seleccionar fecha y hora:
+
+<img width="1160" height="820" alt="image" src="https://github.com/user-attachments/assets/c8aa9251-5eca-420f-8948-053ed8d12307" />
+
+Agendamos la cita con el especialista correspondiente y la confirmamos. 
+
+<img width="925" height="689" alt="image" src="https://github.com/user-attachments/assets/3d55ce98-4e53-474e-a843-1dfc025127f4" />
+
+<img width="916" height="612" alt="image" src="https://github.com/user-attachments/assets/d1a2b023-3289-492f-9fbc-0385e7639a76" />
 
 
-### C. Business Intelligence y Analítica Financiera
+### D. Módulo Historial Médico
+
+Este módulo permite la trazabilidad completa del historial de cada paciente mediante una interfaz optimizada con filtros avanzados. La visualización inmediata de métricas clave (total de registros, casos de emergencia, actividad mensual) permite al personal veterinario identificar rápidamente el estado de salud de la base de pacientes y priorizar la atención según la severidad del diagnóstico
+<img width="1446" height="877" alt="image" src="https://github.com/user-attachments/assets/2573b102-d8a6-450a-bb34-304f0ff1c862" />
+
+
+### E. Módulo Business Intelligence y Analítica Financiera
 Dashboards integrados que transforman la entrada de datos en métricas clave (KPIs) visuales, permitiendo auditar la rentabilidad, facturación, tratamientos,alertas y gestión comercial del centro en tiempo real.
 
+### Dashboard Cliente 
+Analítica que centraliza el comportamiento de la base de usuarios. A través de métricas clave como la tasa de retención y la segmentación demográfica (nuevos vs. inactivos), permite identificar patrones de fidelización y optimizar las estrategias de gestión comercial y atención al cliente en la clínica.
+
+
+<img width="949" height="877" alt="image" src="https://github.com/user-attachments/assets/79c9abf1-dadd-428c-9e50-a4e8af6b2eb8" />
+
+
+<img width="1071" height="843" alt="image" src="https://github.com/user-attachments/assets/45da8fe7-30e4-4edc-8d49-050687decb1f" />
+
+
+### Dashboard Citas
+Centralización de la eficiencia operativa. Este panel monitoriza el flujo de citas en tiempo real, desde el estado de cada consulta hasta la distribución por tipo de servicio, facilitando la gestión de la carga de trabajo basada en la demanda real de la clínica.
+
+
+<img width="941" height="850" alt="image" src="https://github.com/user-attachments/assets/3889d6f4-cbde-4e82-8310-7b50fba9599e" />
+
+<img width="919" height="1030" alt="image" src="https://github.com/user-attachments/assets/56667562-41ca-4c1d-a705-d7b8c772bc43" />
+
+
+### Dashboard Tratamientos
+Este panel desglosa las intervenciones clínicas (consultas, cirugías, vacunaciones) y, crucialmente, clasifica la distribución por niveles de severidad (de bajo a crítico). Esto permite al personal médico identificar rápidamente los pacientes que requieren atención prioritaria, optimizando el triaje clínico basado en datos en tiempo real.
+
+
 <img width="1064" height="853" alt="image" src="https://github.com/user-attachments/assets/741f972f-bc9d-4ee2-99e7-ae15f61a1e25" />
+
+
+### F. Módulo Control de Tratamientos
+Gestión inteligente de tratamientos. Esta vista centraliza el seguimiento clínico mediante indicadores de progreso y categorización automática por estado del paciente (Crítico, En Curso, Completado), facilitando la priorización de intervenciones y asegurando la continuidad terapéutica.
+
+
+<img width="1039" height="870" alt="image" src="https://github.com/user-attachments/assets/a117cca4-0897-4e9b-b1db-b9fc843a5577" />
+
+
+No solamente podemos visualizar el progreso de los pacientes, sino que tambien podemos añadir nuevos registros.
+
+
+<img width="1036" height="874" alt="image" src="https://github.com/user-attachments/assets/0af37f06-70d2-4c5d-bc27-866b626dc0cf" />
 
 ---
 
